@@ -77,6 +77,24 @@ realtime-chat/
 - Node.js 18+
 - npm
 
+
+Запуск
+Терминал 1 — Бекенд:
+
+bash
+cd backend
+npm run dev
+Сервер запустится на http://localhost:3001
+
+Терминал 2 — Фронтенд:
+
+bash
+cd frontend
+npm run dev
+Приложение запустится на http://localhost:5173
+
+Открой два окна браузера и начинай общаться!
+
 ### Установка
 
 ```bash
